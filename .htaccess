@@ -1,0 +1,9 @@
+# Deny direct web access to sensitive files/dirs on Apache.
+# (Nginx users: see README for the equivalent location blocks.)
+<FilesMatch "\.(sqlite|db)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|lib|data)/ - [F,L]
+</IfModule>
