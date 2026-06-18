@@ -2,6 +2,8 @@
 
 *[English](README.md)*
 
+<img alt="截图" src="https://github.com/user-attachments/assets/69b89811-6c46-4693-a09e-f48e814c078b" />
+
 一个存活监控系统。设备按固定周期 POST 一条心跳，系统展示每台设备的在线状态。
 
 程序使用 PHP，由 Claude 辅助制作。

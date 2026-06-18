@@ -2,6 +2,8 @@
 
 *[中文说明](README.zh-CN.md)*
 
+<img alt="Screenshot" src="https://github.com/user-attachments/assets/69b89811-6c46-4693-a09e-f48e814c078b" />
+
 A liveness monitor. Devices POST a heartbeat on a fixed schedule, and the system
 shows whether each device is online.
 
